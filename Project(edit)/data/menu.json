@@ -1,0 +1,77 @@
+[
+  {
+    "price": 50.0,
+    "name": "Matcha Latte",
+    "recipe": [
+      {
+        "qty": 1,
+        "name": "Milk"
+      },
+      {
+        "qty": 1,
+        "name": "Matcha Powder"
+      }
+    ],
+    "id": "D01"
+  },
+  {
+    "price": 55.0,
+    "name": "Hojicha Latte",
+    "recipe": [
+      {
+        "qty": 1,
+        "name": "Milk"
+      },
+      {
+        "qty": 1,
+        "name": "Hojicha Powder"
+      }
+    ],
+    "id": "D02"
+  },
+  {
+    "price": 60.0,
+    "name": "Matcha Honey",
+    "recipe": [
+      {
+        "qty": 1,
+        "name": "Matcha Powder"
+      },
+      {
+        "qty": 1,
+        "name": "Honey"
+      }
+    ],
+    "id": "D03"
+  },
+  {
+    "price": 60.0,
+    "name": "Cocoa",
+    "recipe": [
+      {
+        "qty": 1,
+        "name": "Milk"
+      },
+      {
+        "qty": 1,
+        "name": "Cocoa"
+      }
+    ],
+    "id": "D06"
+  },
+  {
+    "price": 50.0,
+    "name": "Milk Tea",
+    "recipe": [
+      {
+        "qty": 2,
+        "name": "Milk"
+      },
+      {
+        "qty": 1,
+        "name": "Black Tea"
+      }
+    ],
+    "id": "D07"
+  }
+]

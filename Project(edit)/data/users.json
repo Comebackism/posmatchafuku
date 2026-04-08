@@ -1,0 +1,16 @@
+[
+  {
+    "empId": "c001",
+    "name": "Cashier A",
+    "phone": "0811111111",
+    "role": "cashier",
+    "password": "1234"
+  },
+  {
+    "empId": "m001",
+    "name": "Manager A",
+    "phone": "0822222222",
+    "role": "manager",
+    "password": "1234"
+  }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "cost": 7.0,
+        "name": "Milk",
+        "stock": 194
+    },
+    {
+        "cost": 10.0,
+        "name": "Matcha Powder",
+        "stock": 2
+    },
+    {
+        "cost": 9.0,
+        "name": "Hojicha Powder",
+        "stock": 29
+    },
+    {
+        "cost": 5.0,
+        "name": "Honey",
+        "stock": 27
+    },
+    {
+        "cost": 5.0,
+        "name": "Cocoa",
+        "stock": 16
+    },
+    {
+        "cost": 8.0,
+        "name": "Black Tea",
+        "stock": 300
+    }
+]

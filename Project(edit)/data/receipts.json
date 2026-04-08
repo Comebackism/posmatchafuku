@@ -1,0 +1,446 @@
+[
+    {
+        "date": "19\/03\/2026 00:32",
+        "total": 120.0,
+        "customerId": "CUST001",
+        "vat": 8.4,
+        "netTotal": 128.4,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "00",
+                "price": 60.0,
+                "name": "Hojicha Latte",
+                "sweetness": "0",
+                "ice": "0",
+                "toppings": [
+                    "บุก"
+                ]
+            },
+            {
+                "quantity": 1,
+                "size": "0",
+                "price": 60.0,
+                "name": "Matcha Honey",
+                "sweetness": "0",
+                "ice": "0",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "19\/03\/2026 00:37",
+        "total": 50.0,
+        "customerId": "CUST002",
+        "vat": 3.5000000000000004,
+        "netTotal": 53.5,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "0",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "0",
+                "ice": "0",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-19 01:18",
+        "total": 50.0,
+        "customerId": "CUST003",
+        "vat": 3.5000000000000004,
+        "netTotal": 53.5,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "50",
+                "ice": "3",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-19 07:16",
+        "total": 55.0,
+        "customerId": "CUST004",
+        "vat": 3.8500000000000005,
+        "netTotal": 58.85,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 55.0,
+                "name": "Matcha Latte",
+                "sweetness": "50",
+                "ice": "50",
+                "toppings": [
+                    "ไข่มุก"
+                ]
+            }
+        ]
+    },
+    {
+        "date": "2026-03-19 07:18",
+        "total": 55.0,
+        "customerId": "CUST005",
+        "vat": 3.8500000000000005,
+        "netTotal": 58.85,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 55.0,
+                "name": "Hojicha Latte",
+                "sweetness": "50",
+                "ice": "50",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 01:02",
+        "total": 55.0,
+        "customerId": "CUST006",
+        "vat": 3.8500000000000005,
+        "netTotal": 58.85,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 55.0,
+                "name": "Matcha Latte",
+                "sweetness": "50",
+                "ice": "No",
+                "toppings": [
+                    "บุก"
+                ]
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 01:21",
+        "total": 60.0,
+        "customerId": "CUST007",
+        "vat": 4.2,
+        "netTotal": 64.2,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 60.0,
+                "name": "Matcha Latte",
+                "sweetness": "50",
+                "ice": "0",
+                "toppings": [
+                    "Lychee\/Mango Jelly"
+                ]
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 01:42",
+        "total": 50.0,
+        "customerId": "CUST008",
+        "vat": 3.5000000000000004,
+        "netTotal": 53.5,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "0",
+                "ice": "No",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 01:55",
+        "total": 50.0,
+        "customerId": "CUST009",
+        "vat": 3.5000000000000004,
+        "netTotal": 53.5,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "50%",
+                "ice": "Normal",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 22:34",
+        "total": 55.0,
+        "customerId": "CUST010",
+        "vat": 3.8500000000000005,
+        "netTotal": 58.85,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 55.0,
+                "name": "Matcha Latte",
+                "sweetness": "0%",
+                "ice": "Normal",
+                "toppings": [
+                    "Boba"
+                ]
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 22:46",
+        "total": 50.0,
+        "customerId": "CUST011",
+        "vat": 3.5000000000000004,
+        "netTotal": 53.5,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "0%",
+                "ice": "Normal",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 22:56",
+        "total": 50.0,
+        "customerId": "CUST012",
+        "vat": 3.5000000000000004,
+        "netTotal": 54.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "0%",
+                "ice": "Normal",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 22:59",
+        "total": 50.0,
+        "customerId": "CUST013",
+        "vat": 4.0,
+        "netTotal": 54.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "0%",
+                "ice": "Normal",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 23:09",
+        "total": 50.0,
+        "customerId": "CUST014",
+        "vat": 4.0,
+        "netTotal": 54.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "0%",
+                "ice": "Normal",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 23:19",
+        "total": 50.0,
+        "customerId": "CUST015",
+        "vat": 4.0,
+        "netTotal": 54.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "0%",
+                "ice": "Normal",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 23:21",
+        "total": 70.0,
+        "customerId": "CUST016",
+        "vat": 5.0,
+        "netTotal": 75.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 70.0,
+                "name": "Matcha Latte",
+                "sweetness": "0%",
+                "ice": "Normal",
+                "toppings": [
+                    "Konjac Jelly",
+                    "Coconut Jelly"
+                ]
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 23:24",
+        "total": 78.0,
+        "customerId": "CUST017",
+        "vat": 5.0,
+        "netTotal": 83.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "XL",
+                "price": 78.0,
+                "name": "Coco Latte",
+                "sweetness": "50%",
+                "ice": "Less Ice",
+                "toppings": [
+                    "Konjac Jelly",
+                    "Sago"
+                ]
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 23:26",
+        "total": 65.0,
+        "customerId": "CUST018",
+        "vat": 5.0,
+        "netTotal": 70.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 65.0,
+                "name": "Matcha Latte",
+                "sweetness": "0%",
+                "ice": "Normal",
+                "toppings": [
+                    "Boba",
+                    "Konjac Jelly"
+                ]
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 23:27",
+        "total": 50.0,
+        "customerId": "CUST019",
+        "vat": 4.0,
+        "netTotal": 54.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "50%",
+                "ice": "No Ice",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 23:43",
+        "total": 50.0,
+        "customerId": "CUST020",
+        "vat": 4.0,
+        "netTotal": 54.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "50%",
+                "ice": "Normal",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-20 23:56",
+        "total": 55.0,
+        "customerId": "CUST021",
+        "vat": 4.0,
+        "netTotal": 59.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 55.0,
+                "name": "Matcha Latte",
+                "sweetness": "0%",
+                "ice": "Normal",
+                "toppings": [
+                    "Boba"
+                ]
+            }
+        ]
+    },
+    {
+        "date": "2026-03-21 09:36",
+        "total": 50.0,
+        "customerId": "CUST022",
+        "vat": 4.0,
+        "netTotal": 54.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "25%",
+                "ice": "Normal",
+                "toppings": []
+            }
+        ]
+    },
+    {
+        "date": "2026-03-21 10:08",
+        "total": 50.0,
+        "customerId": "CUST023",
+        "vat": 4.0,
+        "netTotal": 54.0,
+        "items": [
+            {
+                "quantity": 1,
+                "size": "M",
+                "price": 50.0,
+                "name": "Matcha Latte",
+                "sweetness": "25%",
+                "ice": "Normal",
+                "toppings": []
+            }
+        ]
+    }
+]
